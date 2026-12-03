@@ -1,12 +1,11 @@
-# CellScope Public Edition v3.3.1 — 2026-11-19
+# CellScope Public Edition v3.4.0 — 2026-12-03
 
-Windows 10/11 (64-bit) packaged build based on the verified 2026-11-14 release. The app starts in English and supports Chinese. It includes PCI, TAC, and MOD3 checks, a 10-day full-feature trial, and live Creem license activation.
+TAC site review now provides High, Medium and Low review priorities with concise conclusions. Results are sorted by priority. Records without sufficient evidence no longer fill the manual-review list.
 
-This update recognizes both `Cover Type` and `Coverage Type` input headers, including when an older saved configuration is present. It shows `v3.3.1` beside the CellScope title and uses the shared network icon in the window and app header.
+The existing PCI checks, MOD3 checks and automatic TAC recommendations are retained. The app starts in English and supports Chinese. The full-feature trial remains 10 days. Purchase and permanent activation remain available through the existing Creem flow.
 
-- Download: `CellScopePublic.exe`
-- Verify SHA-256 against `SHA256SUMS.txt` before running.
-- Purchase: USD 29.90 including tax via the Buy License button or the Creem link in the README.
-- Support: hnzzlulu@gmail.com
+Run `CellScopePublic.exe` on Windows 10/11 (64-bit). Compare its SHA-256 with `SHA256SUMS.txt` if you need to verify the file.
 
-Known limitation: this build is not code signed, so Windows may warn that the publisher is unknown. Engineers must review all suggested changes before applying them to a live network.
+Engineers should review suggested changes before applying them to a network. Review priority indicates inspection order, not confirmed fault severity.
+
+Support: hnzzlulu@gmail.com

@@ -14,12 +14,13 @@ Checking thousands of cells by hand means repeated filtering, distance lookups, 
 
 Typical uses include routine parameter audits, pre-change checks, bulk data-quality review, and handing findings to another engineer. Actual time saved depends on the dataset and the review required.
 
-See the [detailed English user guide](USER_GUIDE_EN.md) for input fields, report sheets, TAC decision logic, and workflow examples.
+See the [detailed English user guide](USER_GUIDE_EN.md) for input fields, report sheets, TAC review priorities, and workflow examples.
 
 ## What it does
 
 - Imports common Chinese or English Excel parameter headers. Blank input templates are in [`templates/`](templates/).
 - Checks PCI, TAC, and MOD3 issues in one workflow and flags source-data problems that can make a recommendation unreliable.
+- Prioritizes TAC site review as High, Medium or Low, with concise conclusions sorted by review order (new in [v3.4.0](https://github.com/RoyYang-CN/CellScope-Public/releases/tag/v3.4.0)). Priority indicates where to look first, not confirmed fault severity.
 - Writes a separate audit workbook; it does not overwrite your input file.
 - Offers Chinese and English interfaces. English is the initial display language.
 

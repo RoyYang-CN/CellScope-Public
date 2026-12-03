@@ -145,27 +145,21 @@ Checks whether conflicts remain after applying recommendations and separates aut
 
 Records distance, regional radius, thresholds and license state used for the run.
 
-## 8. TAC regional decision logic
+## 8. TAC site review priorities
 
-TAC checking does not treat an accidental Delaunay edge as the final business neighborhood. It prioritizes TAC distribution within the configured regional radius.
+Version 3.4.0 adds a concise site-review list, sorted by review priority:
 
-### Regional evidence first
+| Priority | What to do |
+|---|---|
+| High | Review suspected TAC outliers first. |
+| Medium | Review additional suspected TAC outliers. |
+| Low | Verify the TAC configuration when reviewing the area or its boundary. |
 
-Within one RAT, cells are counted inside the spatial radius. TAC voting is cross-frequency.
+The list shows the base station ID, cell count, current TAC, coordinates, priority and a short conclusion. Priority indicates inspection order, not confirmed fault severity. TAC boundaries can produce reasonable alternatives; check the map and local planning constraints before making changes.
 
-### Protect supported current TACs
+Records without sufficient evidence no longer fill the site-review list. Absence from this list does not establish that a site is correctly configured. Existing automatic TAC recommendations remain separate from site-review priorities.
 
-If the current TAC has meaningful regional support, another TAC appearing in a geometric neighborhood does not automatically make the cell an outlier.
-
-### Recommend only on clear majority
-
-A candidate must meet the configured ratio and lead-margin requirements. Weak evidence leaves the recommendation empty.
-
-### Manual review for mixed regions
-
-When TACs meet at a boundary or vote counts are close, the report preserves the evidence and asks for manual review.
-
-**Do not read only the suggested value:** review the TAC distribution, map layer and source coordinates before accepting a change.
+**Do not read only the suggested value:** review the source coordinates, map layer and live-network context before accepting a change.
 
 ## 9. Trial and licensing
 
